@@ -1,10 +1,10 @@
 # Lognormal Conversions
 
-Convert between the parameterisations of the lognormal distribution (μ and σ,
-geometric mean and geometric standard deviation, percentiles, the arithmetic
-mean and standard deviation), with plots and the equations behind them. Several
-distributions can be held at once and compared, and one can be fitted to a data
-set.
+Convert between the parameterisations of the lognormal distribution: μ and σ,
+the geometric mean and the geometric standard deviation, the arithmetic mean
+and standard deviation, the mode, the CV, an error factor, percentiles or an
+interval. Any two numbers give the rest, one distribution at a time or a whole
+table of them.
 
 **On the web:** <https://kvotab.se/logn.html>
 
